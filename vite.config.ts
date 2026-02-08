@@ -7,7 +7,7 @@ export default defineConfig(({ command }) => ({
   base: command === 'build' ? '/paleta/' : '/', // GitHub Pages base path tylko w build
   server: {
     port: 3000,
-    open: true
+    open: false
   },
   build: {
     outDir: 'dist',
